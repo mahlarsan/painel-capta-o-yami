@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-11-27T19:43:57.960939+00:00",
+ "gerado_em": "2026-11-30T23:48:33.233347+00:00",
  "fontes": [
   {
    "fonte": "IDB Lab",
@@ -28,7 +28,7 @@
   },
   {
    "fonte": "FAPESP",
-   "itens": 9,
+   "itens": 8,
    "erro": null
   },
   {
@@ -52,16 +52,6 @@
    "prazo": "2026-12-01",
    "aderencia": 7,
    "visto_em": "2026-11-16"
-  },
-  {
-   "id": "ca9672564a89",
-   "fonte": "FAPESP",
-   "grupo": "Inovação e tecnologia",
-   "titulo": "Bolsa de PD em Inteligência Artificial Instituição: Faculdade de Filosofia, Ciências e Letras de Ribeirão Preto, Universidade de São Paulo (FFCLRP-USP) Cidade: Ribeirão Preto Inscrições até: 27/11/2026 Bolsa de Pós-Doutorado de 24 meses, para atuar no Projeto Temático SoIA. Especificamente, o bolsista atuará no desenvolvimento de técnicas de aprendizado de máquina do estado-da-arte, tais como Aprendizado Profundo, Modelos de Linguagem de Grande Escala (LLM), IA Generativa, Graph-based Learning e Visão Computacional, capazes...",
-   "link": "https://fapesp.br/fusao-de-dados-multimodais-e-modelagem-de-crescimento-baseados-em-aprendizado-de-maquina-para-melhoria-da-producao-de-soja-soia/10002/",
-   "prazo": "2026-11-27",
-   "aderencia": 5,
-   "visto_em": "2026-11-12"
   },
   {
    "id": "6d00f808e3f1",
