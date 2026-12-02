@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-11-30T23:48:33.233347+00:00",
+ "gerado_em": "2026-12-02T08:21:25.035768+00:00",
  "fontes": [
   {
    "fonte": "IDB Lab",
@@ -28,7 +28,7 @@
   },
   {
    "fonte": "FAPESP",
-   "itens": 8,
+   "itens": 6,
    "erro": null
   },
   {
@@ -43,16 +43,6 @@
   }
  ],
  "items": [
-  {
-   "id": "c67cfbae2e7b",
-   "fonte": "FAPESP",
-   "grupo": "Inovação e tecnologia",
-   "titulo": "Bolsa de PD em Inteligência Artificial aplicada a Saúde e Bem-Estar Instituição: Instituto de Computação, Universidade Estadual de Campinas (IC-Unicamp) Cidade: Campinas Inscrições até: 01/12/2026 O Laboratório de Inteligência Artificial (Recod.ai) do IC-Unicamp abre chamada para uma vaga de Pós-Doutorado na área de Inteligência Artificial aplicada a Saúde e Bem-Estar. O(A) bolsista será responsável pela gestão de pesquisas voltadas ao desenvolvimento de algoritmos para o monitoramento contínuo da saúde por meio...",
-   "link": "https://fapesp.br/viva-bem-inteligencia-artificial-para-saude-e-bem-estar/9740/",
-   "prazo": "2026-12-01",
-   "aderencia": 7,
-   "visto_em": "2026-11-16"
-  },
   {
    "id": "6d00f808e3f1",
    "fonte": "FAPESP",
@@ -112,16 +102,6 @@
    "prazo": null,
    "aderencia": 0,
    "visto_em": "2026-10-05"
-  },
-  {
-   "id": "940b9284e532",
-   "fonte": "FAPESP",
-   "grupo": "Inovação e tecnologia",
-   "titulo": "Doctorate Fellowship in Assistive Technologies Instituition: Escola Politécnica, Universidade de São Paulo (Poli-USP) City: São Paulo Deadline for submissions: 2026-12-01 The project aims to develop a modular and sustainable exoskeleton for the rehabilitation of people with motor disabilities. The proposal includes assessing the needs of patients and professionals in the field, ensuring compatibility with other assistive devices under development, such as wheelchairs. Challenges will include...",
-   "link": "https://fapesp.br/centro-de-tecnologias-assistivas-para-as-atividades-da-vida-diaria-ctecvida/10023/",
-   "prazo": null,
-   "aderencia": 0,
-   "visto_em": "2026-11-12"
   },
   {
    "id": "307dc15acade",
