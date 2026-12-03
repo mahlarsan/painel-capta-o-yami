@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-02T08:21:25.035768+00:00",
+ "gerado_em": "2026-12-03T12:59:43.527923+00:00",
  "fontes": [
   {
    "fonte": "IDB Lab",
@@ -13,7 +13,7 @@
   },
   {
    "fonte": "Finep",
-   "itens": 2,
+   "itens": 0,
    "erro": null
   },
   {
@@ -33,7 +33,7 @@
   },
   {
    "fonte": "Embrapii",
-   "itens": 2,
+   "itens": 1,
    "erro": null
   },
   {
@@ -51,16 +51,6 @@
    "link": "https://fapesp.br/algoritmos-para-que-codificando-a-relevancia-da-inteligencia-artificial-nas-praticas-normas-valores-e-sistemas-cientificos/9979/",
    "prazo": null,
    "aderencia": 5,
-   "visto_em": "2026-11-12"
-  },
-  {
-   "id": "c7028b71cd8c",
-   "fonte": "Embrapii",
-   "grupo": "Inovação e tecnologia",
-   "titulo": "UFPR lança chamada pública para empresas integrarem Associação Tecnológica do Centro de Competência Embrapii UFPR em Hidrogênio 11 de novembro de 2026",
-   "link": "https://embrapii.org.br/ufpr-lanca-chamada-publica-para-empresas-integrarem-associacao-tecnologica-do-centro-de-competencia-embrapii-ufpr-em-hidrogenio/",
-   "prazo": null,
-   "aderencia": 4,
    "visto_em": "2026-11-12"
   },
   {
@@ -82,16 +72,6 @@
    "prazo": null,
    "aderencia": 2,
    "visto_em": "2026-11-23"
-  },
-  {
-   "id": "4db19786f5fd",
-   "fonte": "Finep",
-   "grupo": "Inovação e tecnologia",
-   "titulo": "Fundos de Investimento e Empresas Investimento Indireto",
-   "link": "https://www.finep.gov.br/fundos-de-investimento",
-   "prazo": null,
-   "aderencia": 0,
-   "visto_em": "2026-10-05"
   },
   {
    "id": "a300d41011ea",
