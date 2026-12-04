@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-03T12:59:43.527923+00:00",
+ "gerado_em": "2026-12-04T19:30:27.840137+00:00",
  "fontes": [
   {
    "fonte": "IDB Lab",
@@ -13,7 +13,7 @@
   },
   {
    "fonte": "Finep",
-   "itens": 0,
+   "itens": 2,
    "erro": null
   },
   {
@@ -33,7 +33,7 @@
   },
   {
    "fonte": "Embrapii",
-   "itens": 1,
+   "itens": 2,
    "erro": null
   },
   {
@@ -43,6 +43,16 @@
   }
  ],
  "items": [
+  {
+   "id": "eb8339309b20",
+   "fonte": "Embrapii",
+   "grupo": "Inovação e tecnologia",
+   "titulo": "Chamada de R$ 9 mi vai credenciar Institutos Federais como unidades de inovação Parceria entre MEC e Embrapii fortalece projetos de pesquisa, desenvolvimento e inovação com a indústria A Empresa Brasileira de Pesquisa… 4 de dezembro de 2026",
+   "link": "https://embrapii.org.br/chamada-de-r-9-mi-vai-credenciar-institutos-federais-como-unidades-de-inovacao/",
+   "prazo": null,
+   "aderencia": 6,
+   "visto_em": "2026-12-04"
+  },
   {
    "id": "6d00f808e3f1",
    "fonte": "FAPESP",
@@ -72,6 +82,16 @@
    "prazo": null,
    "aderencia": 2,
    "visto_em": "2026-11-23"
+  },
+  {
+   "id": "4db19786f5fd",
+   "fonte": "Finep",
+   "grupo": "Inovação e tecnologia",
+   "titulo": "Fundos de Investimento e Empresas Investimento Indireto",
+   "link": "https://www.finep.gov.br/fundos-de-investimento",
+   "prazo": null,
+   "aderencia": 0,
+   "visto_em": "2026-12-04"
   },
   {
    "id": "a300d41011ea",
