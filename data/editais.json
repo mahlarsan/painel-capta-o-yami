@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-04T19:30:27.840137+00:00",
+ "gerado_em": "2026-12-08T00:09:09.276112+00:00",
  "fontes": [
   {
    "fonte": "IDB Lab",
@@ -28,7 +28,7 @@
   },
   {
    "fonte": "FAPESP",
-   "itens": 6,
+   "itens": 5,
    "erro": null
   },
   {
@@ -47,21 +47,11 @@
    "id": "eb8339309b20",
    "fonte": "Embrapii",
    "grupo": "Inovação e tecnologia",
-   "titulo": "Chamada de R$ 9 mi vai credenciar Institutos Federais como unidades de inovação Parceria entre MEC e Embrapii fortalece projetos de pesquisa, desenvolvimento e inovação com a indústria A Empresa Brasileira de Pesquisa… 4 de dezembro de 2026",
+   "titulo": "Chamada de R$ 9 mi vai credenciar Institutos Federais como unidades de inovação 4 de dezembro de 2026",
    "link": "https://embrapii.org.br/chamada-de-r-9-mi-vai-credenciar-institutos-federais-como-unidades-de-inovacao/",
    "prazo": null,
-   "aderencia": 6,
+   "aderencia": 4,
    "visto_em": "2026-12-04"
-  },
-  {
-   "id": "6d00f808e3f1",
-   "fonte": "FAPESP",
-   "grupo": "Inovação e tecnologia",
-   "titulo": "Post-Doctoral Fellowship in Sociology of Science and Technology Instituition: Departamento de Sociologia – Faculdade de Filosofia, Letras e Ciências Humanas, Universidade de São Paulo (FFLCH-USP) City: São Paulo Deadline for submissions: 2026-12-04 The researcher will lead a study aiming at investigating how Artificial Intelligence views, narratives and futures are codified in S&T policies and systems internationally, producing effects on the governance, funding, and organization of scientific research. The successful candidate will conduct qualitative research and literature review...",
-   "link": "https://fapesp.br/algoritmos-para-que-codificando-a-relevancia-da-inteligencia-artificial-nas-praticas-normas-valores-e-sistemas-cientificos/9979/",
-   "prazo": null,
-   "aderencia": 5,
-   "visto_em": "2026-11-12"
   },
   {
    "id": "9c9b7be676cf",
@@ -69,7 +59,7 @@
    "grupo": "Inovação e tecnologia",
    "titulo": "Bolsas de PD em Risco Climático e Finanças Empíricas Instituição: Escola de Administração de Empresas de São Paulo, Fundação Getulio Vargas (FGV EAESP) Cidade: São Paulo Inscrições até: 07/12/2026 O FGVquantfin – Centro de Estudos Quantitativos em Economia e Finanças (CEQEF) da FGV-EAESP abre chamada de candidatura para 2 (duas) bolsas de pós-doutorado FAPESP: 1) Eixo Métodos de previsão para dados econômicos e climáticos em alta dimensão – “Elaboração, execução e análise de suporte computacional”,...",
    "link": "https://fapesp.br/modelagem-e-previsao-econometrica-em-modelos-de-alta-dimensao/10019/",
-   "prazo": "2026-12-07",
+   "prazo": null,
    "aderencia": 2,
    "visto_em": "2026-11-12"
   },
