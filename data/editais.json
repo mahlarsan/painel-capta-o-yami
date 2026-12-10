@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-08T22:08:36.937137+00:00",
+ "gerado_em": "2026-12-10T01:11:26.758794+00:00",
  "fontes": [
   {
    "fonte": "IDB Lab",
@@ -33,7 +33,7 @@
   },
   {
    "fonte": "Embrapii",
-   "itens": 2,
+   "itens": 3,
    "erro": null
   },
   {
@@ -44,13 +44,23 @@
  ],
  "items": [
   {
+   "id": "b4d8c3d25b92",
+   "fonte": "Embrapii",
+   "grupo": "Inovação e tecnologia",
+   "titulo": "Embrapii se despede do conselheiro Bruno Quick Com profundo pesar, a Empresa Brasileira de Pesquisa e Inovação Industrial (Embrapii) lamenta o falecimento de Bruno Quick, diretor técnico… 9 de dezembro de 2026",
+   "link": "https://embrapii.org.br/embrapii-se-despede-do-conselheiro-bruno-quick/",
+   "prazo": null,
+   "aderencia": 6,
+   "visto_em": "2026-12-10"
+  },
+  {
    "id": "eb8339309b20",
    "fonte": "Embrapii",
    "grupo": "Inovação e tecnologia",
    "titulo": "Chamada de R$ 9 mi vai credenciar Institutos Federais como unidades de inovação 4 de dezembro de 2026",
    "link": "https://embrapii.org.br/chamada-de-r-9-mi-vai-credenciar-institutos-federais-como-unidades-de-inovacao/",
    "prazo": null,
-   "aderencia": 4,
+   "aderencia": 6,
    "visto_em": "2026-12-04"
   },
   {
