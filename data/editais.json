@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-12T03:51:13.260842+00:00",
+ "gerado_em": "2026-12-15T08:06:33.879043+00:00",
  "fontes": [
   {
    "fonte": "IDB Lab",
@@ -19,7 +19,7 @@
   {
    "fonte": "BNDES",
    "itens": 0,
-   "erro": "HTTPSConnectionPool(host='www.bndes.gov.br', port=443): Max retries exceeded with url: /wps/portal/site/home/transparenc"
+   "erro": null
   },
   {
    "fonte": "CNPq",
@@ -28,7 +28,7 @@
   },
   {
    "fonte": "FAPESP",
-   "itens": 3,
+   "itens": 4,
    "erro": null
   },
   {
@@ -52,6 +52,16 @@
    "prazo": null,
    "aderencia": 2,
    "visto_em": "2026-11-23"
+  },
+  {
+   "id": "ce1d99c4dcd6",
+   "fonte": "FAPESP",
+   "grupo": "Inovação e tecnologia",
+   "titulo": "Post-Doctoral Fellowship in Geometry and Topology Instituition: Centro de Ciências Exatas e de Tecnologia, Universidade Federal de São Carlos (CCET-UFSCar) City: São Carlos Deadline for submissions: 2027-01-24 Post-Doctoral research in the FAPESP Thematic Project “Singularity theory and its applications to differential geometry and the qualitative theory of differential equations” (grant 2025/08919-0), under Professor Francisco Braun at UFSCar, São Carlos. The project studies global injectivity, mainly in the polynomial case, including conditions for...",
+   "link": "https://fapesp.br/teoria-das-singularidades-e-suas-aplicacoes-a-geometria-diferencial-e-a-teoria-qualitativa-de-equacoes-diferenciais/10119/",
+   "prazo": null,
+   "aderencia": 1,
+   "visto_em": "2026-12-15"
   },
   {
    "id": "4db19786f5fd",
