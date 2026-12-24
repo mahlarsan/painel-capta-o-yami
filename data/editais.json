@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-23T17:39:47.169328+00:00",
+ "gerado_em": "2026-12-24T17:29:17.351680+00:00",
  "fontes": [
   {
    "fonte": "IDB Lab",
@@ -19,7 +19,7 @@
   {
    "fonte": "BNDES",
    "itens": 0,
-   "erro": null
+   "erro": "HTTPSConnectionPool(host='www.bndes.gov.br', port=443): Max retries exceeded with url: /wps/portal/site/home/transparenc"
   },
   {
    "fonte": "CNPq",
